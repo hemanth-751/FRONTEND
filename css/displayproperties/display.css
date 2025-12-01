@@ -1,0 +1,62 @@
+body{
+   /* overflow-y: hidden;
+    overflow-x: hidden;*/
+}
+.box1 {
+    border-radius: 20px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+}
+
+.box2 {
+    border-radius: 20px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: brown;
+}
+
+.box3 {
+    border-radius: 20px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: gold;
+}
+
+.box4 {
+    border-radius: 20px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: orange;
+}
+
+.box5 {
+    border-radius: 20px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: bisque;
+}
+
+.box6 {
+    border-radius: 20px;
+    margin-top: 20px;
+    width: 200px;
+    height: 200px;
+    background-color: goldenrod;
+}
+
+.parent {
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    margin-top: 80px;
+    margin-left: 100px;
+}

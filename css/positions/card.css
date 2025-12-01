@@ -1,0 +1,80 @@
+body {
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+#heading {
+    position: relative;
+    left: 40px;
+}
+
+.card {
+    width: 400px;
+    height: 400px;
+    background-color: rgb(182, 221, 228);
+    border-radius: 10px;
+}
+
+.card {
+    position: relative;
+    left: 400px;
+
+}
+
+#name {
+    position: relative;
+    left: 20px;
+}
+
+#nameinput {
+    position: relative;
+    left: 20px;
+    border-radius: 20px;
+    width: 300px;
+     height: 20px;
+}
+
+#age {
+    position: relative;
+    left: 20px;
+}
+
+#ageinput {
+    position: relative;
+    left: 20px;
+    border-radius: 20px;
+    width: 300px;
+    height: 20px;
+}
+
+#email {
+    position: relative;
+    left: 20px;
+}
+
+#emailinput {
+    position: relative;
+    left: 20px;
+    border-radius: 20px;
+    width: 300px;
+    height: 20px;
+}
+
+#service {
+    position: relative;
+    left: 20px;
+}
+
+#textarea{
+    position: relative;
+    left: 20px;
+    border-radius: 15px;
+    width: 350px;
+}
+#subm{
+    position: relative;
+    left: 20px;
+    border-radius: 20px;
+    width: 300px;
+    height: 20px;
+}

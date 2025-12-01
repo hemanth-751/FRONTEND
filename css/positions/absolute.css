@@ -1,0 +1,15 @@
+.parent{
+
+}
+#heading1{
+    position: absolute;
+    right: 100px;
+}
+#heading2{
+    position: absolute;
+    right: 300px;
+}
+#heading3{
+    position: absolute;
+    bottom: 400px;
+}

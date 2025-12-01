@@ -1,0 +1,58 @@
+h1{
+    
+    border: 10px solid black;
+    border-radius: 100px;
+}
+
+img{
+    height: 100px;
+    width: 100px;
+    border: 5px solid black;
+    border-radius: 500px;
+}
+.image1{
+    position: inherit;
+    left: 100px;
+    top: 100px;
+}
+.image2{
+    position: inherit;
+    left: 100px;
+    top: 100px;
+}
+.image3{
+    position: inherit;
+    left: 100px;
+    top: 100px;
+}
+.image4{
+     position: inherit;
+    left: 100px;
+    top: 100px;
+   
+}
+.image5{ position: inherit;
+    left: 100px;
+    top: 100px;
+    
+}
+.image6{
+     position: inherit;
+    left: 100px;
+    top: 100px;
+}
+.image7{
+    position: inherit;
+    left: 100px;
+    top: 100px;
+}
+.image8{
+     position: inherit;
+    left: 100px;
+    top: 100px;
+}
+.image9{
+     position: inherit;
+    left: 100px;
+    top: 100px;
+}

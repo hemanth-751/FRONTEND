@@ -1,0 +1,13 @@
+body{
+    overflow-y: hidden;
+    overflow-x: hidden;
+}
+
+.parent{
+    position: fixed; /*combination of absolute and relative is called fixed*/
+    left: 300px;
+}
+#headings{
+    position: fixed;/*while in individual class or div it works as absolute */
+    left: 200px;
+}
