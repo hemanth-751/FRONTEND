@@ -23,5 +23,3 @@ setTimeout(()=>{
 },3000)//it will take 3 sec to execute
 console.log(4);
 console.log(5);
-
-

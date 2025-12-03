@@ -3,6 +3,3 @@ async function hlo(){
 }
 const a=await hlo()
 console.log(a);
-
-
-
