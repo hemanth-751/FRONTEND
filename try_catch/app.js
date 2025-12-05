@@ -1,6 +1,6 @@
 try{
     console.log(a);
-    
+
 }
 catch(e ){
     // console.log(e);
@@ -12,5 +12,5 @@ catch(e ){
 }
 finally{
     console.log("osdhiea");
-    
+       
 }
